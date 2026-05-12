@@ -1,5 +1,5 @@
 import React, { useState, useRef, useCallback, useEffect, memo } from "react";
-import { motion, AnimatePresence, useInView, useMotionValue, useSpring } from "framer-motion";
+import { motion, AnimatePresence, useInView } from "framer-motion";
 
 /* ══════════════════════════════════════════════
    KEYFRAMES — all looping via CSS (zero JS per frame)

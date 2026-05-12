@@ -1,5 +1,5 @@
-import React, { useState, useRef, useEffect, memo } from "react";
-import { motion, AnimatePresence, useInView } from "framer-motion";
+import React, { useState, memo } from "react";
+import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 
 /* ════════════════════ GLOBAL STYLES ════════════════════ */

@@ -1,4 +1,4 @@
-import React, { useEffect, useRef } from "react";
+import React from "react";
 import Header from "./components/dashboard/header";
 import Footer from "./components/dashboard/footer";
 import { Outlet, useLocation } from "react-router-dom";

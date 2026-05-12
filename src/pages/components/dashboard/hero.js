@@ -1,6 +1,6 @@
 import React, { useEffect, useRef, useState, useCallback, useMemo } from "react";
 import { useNavigate } from "react-router-dom";
-import { motion, useMotionValue, useSpring, AnimatePresence } from "framer-motion";
+import { motion } from "framer-motion";
 
 /* ─────────────────────────────────────────────────────────────────
    PERF FIXES APPLIED:
